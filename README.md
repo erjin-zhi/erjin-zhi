@@ -19,6 +19,16 @@
 </p>
 
 <p align="center">
+  <a href="https://erjin-zhi.github.io/apps/#onelink"><picture><source
+    media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
+    srcset="./assets/onelink-small.svg"><img
+    src="./assets/onelink.svg" width="50%" alt="唤邻 OneLink · 鼠标碰边，点亮旁边的 Mac"></picture></a><a href="https://erjin-zhi.github.io/apps/#commitbar"><picture><source
+    media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
+    srcset="./assets/commitbar-small.svg"><img
+    src="./assets/commitbar.svg" width="50%" alt="提交簿 CommitBar · 在菜单栏对比多个仓库的提交趋势"></picture></a>
+</p>
+
+<p align="center">
   <a href="https://erjin-zhi.github.io/apps/#lanbox"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
     srcset="./assets/lanbox-small.svg"><img
