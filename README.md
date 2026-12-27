@@ -1,38 +1,38 @@
 <p align="center">
   <a href="https://erjin-zhi.github.io/"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="./assets/studio-small.svg"><img
-    src="./assets/studio.svg" width="100%" alt="erjin-zhi · 不独立开发者。一个人，几台 Mac，一群 AI 搭档。我给自己做 Mac 应用和 Chrome 扩展。进入个人主页"></picture></a>
+    srcset="https://erjin-zhi.github.io/assets/profile/studio-small.svg"><img
+    src="https://erjin-zhi.github.io/assets/profile/studio.svg" width="100%" alt="erjin-zhi · 不独立开发者。一个人，几台 Mac，一群 AI 搭档。我给自己做 Mac 应用和 Chrome 扩展。进入个人主页"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://erjin-zhi.github.io/apps/#remote"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="./assets/remote-small.svg"><img
-    src="./assets/remote.svg" width="33.33%" alt="远程伴侣 RemoteMate · 让 Mac 保持清醒，随时远程连接"></picture></a><a href="https://erjin-zhi.github.io/apps/#sendword"><picture><source
+    srcset="https://erjin-zhi.github.io/assets/profile/remote-small.svg"><img
+    src="https://erjin-zhi.github.io/assets/profile/remote.svg" width="33.33%" alt="远程伴侣 RemoteMate · 让 Mac 保持清醒，随时远程连接"></picture></a><a href="https://erjin-zhi.github.io/apps/#sendword"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="./assets/sendword-small.svg"><img
-    src="./assets/sendword.svg" width="33.33%" alt="捎信 SendWord · AI 等我确认时，手机提醒我"></picture></a><a href="https://erjin-zhi.github.io/apps/#silk"><picture><source
+    srcset="https://erjin-zhi.github.io/assets/profile/sendword-small.svg"><img
+    src="https://erjin-zhi.github.io/assets/profile/sendword.svg" width="33.33%" alt="捎信 SendWord · AI 等我确认时，手机提醒我"></picture></a><a href="https://erjin-zhi.github.io/apps/#silk"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="./assets/silk-small.svg"><img
-    src="./assets/silk.svg" width="33.33%" alt="丝阅 Silk · 核对报告，导出 PDF 或长图"></picture></a>
+    srcset="https://erjin-zhi.github.io/assets/profile/silk-small.svg"><img
+    src="https://erjin-zhi.github.io/assets/profile/silk.svg" width="33.33%" alt="丝阅 Silk · 核对报告，导出 PDF 或长图"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://erjin-zhi.github.io/apps/#onelink"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="./assets/onelink-small.svg"><img
-    src="./assets/onelink.svg" width="50%" alt="唤邻 OneLink · 鼠标碰边，点亮旁边的 Mac"></picture></a><a href="https://erjin-zhi.github.io/apps/#commitbar"><picture><source
+    srcset="https://erjin-zhi.github.io/assets/profile/onelink-small.svg"><img
+    src="https://erjin-zhi.github.io/assets/profile/onelink.svg" width="50%" alt="唤邻 OneLink · 鼠标碰边，点亮旁边的 Mac"></picture></a><a href="https://erjin-zhi.github.io/apps/#commitbar"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="./assets/commitbar-small.svg"><img
-    src="./assets/commitbar.svg" width="50%" alt="提交簿 CommitBar · 在菜单栏对比多个仓库的提交趋势"></picture></a>
+    srcset="https://erjin-zhi.github.io/assets/profile/commitbar-small.svg"><img
+    src="https://erjin-zhi.github.io/assets/profile/commitbar.svg" width="50%" alt="提交簿 CommitBar · 在菜单栏对比多个仓库的提交趋势"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://erjin-zhi.github.io/apps/#lanbox"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="./assets/lanbox-small.svg"><img
-    src="./assets/lanbox.svg" width="100%" alt="投篮 LanBox · 把文件投进局域网（LAN），手机扫码就能和 Mac 互传文件"></picture></a>
+    srcset="https://erjin-zhi.github.io/assets/profile/lanbox-small.svg"><img
+    src="https://erjin-zhi.github.io/assets/profile/lanbox.svg" width="100%" alt="投篮 LanBox · 把文件投进局域网（LAN），手机扫码就能和 Mac 互传文件"></picture></a>
 </p>
 
 <p align="center">
