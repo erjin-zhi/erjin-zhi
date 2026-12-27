@@ -8,7 +8,11 @@
 
 <p align="center">
   你好，我是 erjin-zhi。我给自己做 Mac 应用和 Chrome 扩展。<br>
-  几台电脑上的 AI 各自忙，需要我时，<a href="https://github.com/erjin-zhi/send-word">捎信</a>就把消息送到手机上。
+  <a href="https://erjin-zhi.github.io/apps/#remote">远程伴侣 RemoteMate</a>
+  &nbsp; · &nbsp;
+  <a href="https://erjin-zhi.github.io/apps/#sendword">捎信 SendWord</a>
+  &nbsp; · &nbsp;
+  <a href="https://erjin-zhi.github.io/apps/#silk">丝阅 Silk</a>
 </p>
 
 <p align="center">
