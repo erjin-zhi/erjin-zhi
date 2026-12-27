@@ -19,6 +19,13 @@
 </p>
 
 <p align="center">
+  <a href="https://erjin-zhi.github.io/apps/#lanbox"><picture><source
+    media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
+    srcset="./assets/lanbox-small.svg"><img
+    src="./assets/lanbox.svg" width="100%" alt="投篮 LanBox · 把文件投进局域网（LAN），手机扫码就能和 Mac 互传文件"></picture></a>
+</p>
+
+<p align="center">
   <a href="https://erjin-zhi.github.io/">个人主页</a>
   &nbsp;·&nbsp;
   <a href="https://erjin-zhi.github.io/apps/"><strong>打开工具箱 ↗</strong></a>
