@@ -24,8 +24,8 @@
     srcset="https://erjin-zhi.github.io/assets/profile/onelink-small.svg"><img
     src="https://erjin-zhi.github.io/assets/profile/onelink.svg" width="50%" alt="唤邻 OneLink · 鼠标碰边，点亮旁边的 Mac"></picture></a><a href="https://erjin-zhi.github.io/apps/#commitbar"><picture><source
     media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)"
-    srcset="https://erjin-zhi.github.io/assets/profile/commitbar-small.svg"><img
-    src="https://erjin-zhi.github.io/assets/profile/commitbar.svg" width="50%" alt="提交簿 CommitBar · 在菜单栏对比多个仓库的提交趋势"></picture></a>
+    srcset="https://erjin-zhi.github.io/assets/profile/commitbar-small.svg?v=1.1.0"><img
+    src="https://erjin-zhi.github.io/assets/profile/commitbar.svg?v=1.1.0" width="50%" alt="提交簿 CommitBar · 在菜单栏对比 GitHub 和 GitLab 的提交趋势"></picture></a>
 </p>
 
 <p align="center">
